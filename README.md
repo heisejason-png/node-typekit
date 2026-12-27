@@ -45,3 +45,4 @@ The Node.js Typekit API client is licensed under the new BSD license. Copyright 
 Created by Jason Heise
 Owned by Jason Heisr heisejason-png Giters
 https://facebook.com  Owned by Mark Zuckerberg https://Shazelstar.Atlassian.net
+https://muse.ai jason-muse-2965@muse.ai
